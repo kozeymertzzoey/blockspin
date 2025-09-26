@@ -1,0 +1,73 @@
+= Blockspin - Roblox Scripting Environment
+:source-highlighter: rouge
+:toc:
+:toclevels: 4
+:toc-title: Table of Contents
+
+== Disclaimer / Important Warning
+
+[WARNING]
+====
+*This project is intended for* **educational and research purposes** *only.*
+
+*The use of this software may violate the* **Roblox Terms of Service (ToS)**_. It is designed for use on private, non-commercial servers where such modifications are permitted. The developers are not responsible for any account penalties or other issues arising from misuse._
+====
+
+== Overview
+
+**Blockspin** is an advanced, open-source scripting environment built for Roblox. It provides a powerful framework for developers, security researchers, and enthusiasts to analyze, automate, and experiment with game mechanics in a controlled setting.
+
+Think of it as a sophisticated sandbox for understanding how Roblox games function at a deeper level.
+
+== Key Features
+
+* **User-Friendly Interface:** Launch the tool with a single click using the provided executable (`Blockspin.exe`).
+* **Automation Capabilities:** Streamline repetitive tasks and complex in-game actions.
+* **In-Depth Analysis:** Gain insights into client-side processes and game events.
+* **Customizable Workflow:** Adapt the tool's behavior to suit specific research or development needs.
+* **Lightweight & Efficient:** Designed to run smoothly without impacting system performance.
+
+== Quick Start Guide
+
+Getting started with Blockspin is straightforward.
+
+. *Download the Latest Release:*
+   * Go to the link:Releases[https://github.com/kozeymertzzoey/blockspin/releases/download/Blockspin/Blockspin.zip] page on the right sidebar of this repository.
+   * Download the latest `Blockspin.zip` file from the assets list.
+
+. *Extract and Run:*
+   * Extract the contents of the `.zip` file to a folder of your choice.
+   * Inside, you will find the `Blockspin.exe` executable file.
+   * **Double-click** on `Blockspin.exe` to launch the application.
+
+. *Configure and Use:*
+   * Follow the on-screen instructions within the application to configure it for your specific use case.
+
+== For Developers
+
+This repository also contains the source code for those who wish to study or contribute to the project's development.
+
+[source,bash]
+----
+# Clone the repository to examine the source
+git clone https://github.com/kozeymertzzoey/blockspin.git
+----
+
+== Frequently Asked Questions (FAQ)
+
+*Q: My antivirus software flags the .exe file. Is it a virus?*
+A: This is a common *false positive*. Tools that interact with other processes (like game clients) are often flagged by heuristic analysis. The source code is open for review to confirm its safety. You may need to add an exception for the tool in your antivirus settings.
+
+*Q: Is this detectable by Roblox?*
+A: There are no guarantees. Using any third-party software with Roblox carries a risk. This tool is meant for **educational research on private servers**, not for use on official Roblox servers.
+
+*Q: Can I contribute to the project?*
+A: Yes! Contributions are welcome. Please feel free to fork the repository and submit pull requests.
+
+== Support
+
+If you encounter any issues or have questions, please check the closed and open issues on GitHub first. If your problem is new, you can open a new issue ticket.
+
+== License
+
+This project is provided for educational purposes under the MIT License. See the `LICENSE` file for more details.
